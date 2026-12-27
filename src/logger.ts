@@ -1,6 +1,6 @@
-import { JsonFormatter } from './formatters/json';
-import { ConsoleTransport } from './transports/console';
-import { Formatter, LogLevel, Transport } from './types';
+import { JsonFormatter } from './formatters/json.js';
+import { ConsoleTransport } from './transports/console.js';
+import { Formatter, LogLevel, Transport } from './types.js';
 
 type TOptions = {
   name?: string;

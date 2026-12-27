@@ -1,4 +1,4 @@
-import { LogEntry, LogLevel, Transport } from '../types';
+import { LogEntry, LogLevel, Transport } from '../types.js';
 
 export class ConsoleTransport implements Transport {
   write(entry: LogEntry, formatted: string): void {
