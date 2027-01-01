@@ -1,4 +1,4 @@
-import { LogLevelNames, type Formatter, type LogEntry } from '../types';
+import { LogLevelNames, type Formatter, type LogEntry } from '../types.js';
 
 export class PrettyFormatter implements Formatter {
   private indent = 2;
